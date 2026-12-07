@@ -9,24 +9,24 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    x86_64-linux = "1nfabw4ghx5p205bsizdhklwxc1x4scg5zgj3a10w7b4g66z0744";
-    armv6l-linux = "0fm67i4r88h47fmz0i8lj34jzadlfz2s9viclqxak4izxz0kcn8a";
-    aarch64-linux = "05r3bjjcysf1j9rv42dgh08q0y069yjbkpn7d5xkaxisr3c0655g";
-    x86_64-darwin = "1v2cnc9rm6981w8jmpjmra6aj6fq49p73pnj473mp1zg1jyrficw";
-    aarch64-darwin = "00x5r51h7v9z29p711a0wmsn2s1basl40d0bmn427gcynsfn2nyp";
+    x86_64-linux = "0isjqzg70063yjjvr9bmygh6lnx9mwh41002akc480qcwldkfsl6";
+    armv6l-linux = "0qp1nlvd4na2qw3k4k5skab5adjm3r6jg2jd29kr4pq3a2bf9fa2";
+    aarch64-linux = "0qiwj00j8kmv9c7ycclirf781lig1bcc9k01h3jbhcmnsj02pjvg";
+    x86_64-darwin = "14gfizj0mkpb1i2wvs9c9msj7pz040gfs16yb2l1dscr7cawkiy1";
+    aarch64-darwin = "1xabf5kqvdr1dx9ikmwdxfhlssss8syvp7flvbadgls8cqlk2wbs";
   };
 
   urlMap = {
-    x86_64-linux = "https://github.com/dash0hq/dash0-cli/releases/download/v1.26.0/dash0_1.26.0_linux_amd64.tar.gz";
-    armv6l-linux = "https://github.com/dash0hq/dash0-cli/releases/download/v1.26.0/dash0_1.26.0_linux_arm.tar.gz";
-    aarch64-linux = "https://github.com/dash0hq/dash0-cli/releases/download/v1.26.0/dash0_1.26.0_linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/dash0hq/dash0-cli/releases/download/v1.26.0/dash0_1.26.0_macos_amd64.tar.gz";
-    aarch64-darwin = "https://github.com/dash0hq/dash0-cli/releases/download/v1.26.0/dash0_1.26.0_macos_arm64.tar.gz";
+    x86_64-linux = "https://github.com/dash0hq/dash0-cli/releases/download/v1.27.0/dash0_1.27.0_linux_amd64.tar.gz";
+    armv6l-linux = "https://github.com/dash0hq/dash0-cli/releases/download/v1.27.0/dash0_1.27.0_linux_arm.tar.gz";
+    aarch64-linux = "https://github.com/dash0hq/dash0-cli/releases/download/v1.27.0/dash0_1.27.0_linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/dash0hq/dash0-cli/releases/download/v1.27.0/dash0_1.27.0_macos_amd64.tar.gz";
+    aarch64-darwin = "https://github.com/dash0hq/dash0-cli/releases/download/v1.27.0/dash0_1.27.0_macos_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "dash0";
-  version = "1.26.0";
+  version = "1.27.0";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
